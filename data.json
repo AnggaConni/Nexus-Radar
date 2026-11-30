@@ -56985,5 +56985,334 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "26721f1cf381304f462919d7b786237f",
+        "timestamp": "2026-11-30T04:50:52.292924",
+        "title": "Sea again recedes ‘unusually’ in Alappuzha's Purakkad; second instance in two weeks",
+        "summary": "The sea again retreated nearly 50 metres in a small section along the Purakkad coast in Alappuzha, India, on Sunday morning. This marks the second such unusual instance of sea recession in the last two weeks.",
+        "domain_classification": [
+            "Ocean",
+            "Climate",
+            "DRR"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "India",
+            "region": "Kerala",
+            "lat": 10.3528744,
+            "lon": 76.5120396
+        },
+        "manifestation": {
+            "how_it_is_observed": "Sea retreated nearly 50 metres from the coastline in a small section along Purakkad coast.",
+            "key_indicators": [
+                "Unusual sea recession",
+                "Recession of 50 metres",
+                "Repeated occurrence within two weeks"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "Coastal communities",
+                "Marine ecosystems",
+                "Coastal infrastructure",
+                "Local economy"
+            ]
+        },
+        "escalation": {
+            "speed": "medium",
+            "urgency": "medium"
+        },
+        "sources": [
+            "https://onmanorama.com/news/kerala/2024/03/31/sea-recedes-again-in-alappuzha-officials-rule-out-possibility-of-tsunami.amp.html"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "natural_anomaly"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 7,
+            "risk_type": [
+                "Natural Disaster Potential",
+                "Environmental Instability"
+            ],
+            "severity_level": "high",
+            "needs_immediate_intervention": true,
+            "explanation": "The unusual and repeated recession of the sea, even with officials ruling out an immediate tsunami threat, warrants urgent scientific investigation. Such phenomena can be precursors to seismic activity, tsunamis, or indicators of significant environmental or geological shifts. The lack of a clear, understood explanation creates uncertainty and potential for future, more severe events, impacting coastal communities and ecosystems. The recurrence amplifies the concern, suggesting a persistent underlying cause that needs to be identified."
+        },
+        "priority_score": 62,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation",
+                    "risk_assessment",
+                    "root_cause",
+                    "signal_validation",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "climate_signal",
+                "node": "Climate Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "ecological_stress",
+                "node": "Ecological Stress",
+                "stage": "Ecosystem response",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "exposure_growth",
+                "node": "Exposure Growth",
+                "stage": "Exposure",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "water_system",
+                "domain": "Water System",
+                "node_id": "dependent_systems",
+                "node": "Dependent Systems",
+                "stage": "Downstream impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "technology_digital_system",
+                "domain": "Technology & Digital Transformation",
+                "node_id": "technology_signal",
+                "node": "Technology Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "risk_assessment",
+                    "summary"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "64b31aa577b3f79097d442cefc2e0960",
+        "timestamp": "2026-11-30T04:51:24.845968",
+        "title": "The sea recedes from Yucatán beaches; risks of this phenomenon",
+        "summary": "On the night of Wednesday, April 30, visitors to the beaches of Progreso, Telchac Puerto, and Celestún were surprised by a strange phenomenon: they saw the sea recede several meters.",
+        "domain_classification": [
+            "Ocean",
+            "Climate"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "Mexico",
+            "region": "Yucatán",
+            "lat": 20.6845957,
+            "lon": -88.8755669
+        },
+        "manifestation": {
+            "how_it_is_observed": "The sea unexpectedly receded several meters from the beaches of Progreso, Telchac Puerto, and Celestún.",
+            "key_indicators": [
+                "Unusual sea recession",
+                "Exposed seabed"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "Coastal communities",
+                "Marine ecosystems",
+                "Tourism",
+                "Coastal infrastructure"
+            ]
+        },
+        "escalation": {
+            "speed": "medium",
+            "urgency": "medium"
+        },
+        "sources": [
+            "https://theyucatantimes.com/2025/05/the-sea-recedes-from-yucatan-beaches-risks-of-this-phenomenon"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "natural_anomaly"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 7,
+            "risk_type": [
+                "environmental"
+            ],
+            "severity_level": "medium",
+            "needs_immediate_intervention": true,
+            "explanation": "The sudden and unexplained recession of the sea from multiple coastal areas is a significant environmental anomaly. While the immediate impacts are not detailed, such phenomena can indicate underlying geological or oceanographic shifts, or even precede more hazardous events like tsunamis. If left uninvestigated, it poses a systemic risk by leaving coastal communities unprepared for potential future occurrences, impacting ecosystems, infrastructure, and human safety."
+        },
+        "priority_score": 62,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation",
+                    "risk_assessment",
+                    "root_cause",
+                    "signal_validation"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "climate_signal",
+                "node": "Climate Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "ecological_stress",
+                "node": "Ecological Stress",
+                "stage": "Ecosystem response",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "exposure_growth",
+                "node": "Exposure Growth",
+                "stage": "Exposure",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "water_system",
+                "domain": "Water System",
+                "node_id": "dependent_systems",
+                "node": "Dependent Systems",
+                "stage": "Downstream impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "systemic_vulnerability",
+                "node": "Systemic Vulnerability",
+                "stage": "Cascading risk",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "technology_digital_system",
+                "domain": "Technology & Digital Transformation",
+                "node_id": "technology_signal",
+                "node": "Technology Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            }
+        ]
     }
 ]
