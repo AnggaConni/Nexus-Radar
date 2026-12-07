@@ -59061,5 +59061,354 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "d4448b91053d8dc700afcf4d7732aa73",
+        "timestamp": "2026-12-07T04:55:49.972130",
+        "title": "Unusual Sea Recession Along Purakkad Coast in Alappuzha",
+        "summary": "The sea unexpectedly retreated nearly 50 metres along a section of the Purakkad coast in Alappuzha for the second time within a two-week period, indicating an abnormal coastal phenomenon.",
+        "domain_classification": [
+            "Ocean",
+            "Climate"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "India",
+            "region": "Kerala",
+            "lat": 10.3528744,
+            "lon": 76.5120396
+        },
+        "manifestation": {
+            "how_it_is_observed": "Visual observation of the shoreline where the sea receded nearly 50 metres from the normal coastline.",
+            "key_indicators": [
+                "Abnormal shoreline retreat",
+                "Repeated coastal anomalies within a short timeframe"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "Coastal stability",
+                "Local fishing communities",
+                "Shoreline ecosystems"
+            ]
+        },
+        "escalation": {
+            "speed": "fast",
+            "urgency": "medium"
+        },
+        "sources": [
+            "https://onmanorama.com/news/kerala/2024/03/31/sea-recedes-again-in-alappuzha-officials-rule-out-possibility-of-tsunami.amp.html"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "natural_anomaly"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 6,
+            "risk_type": [
+                "coastal erosion",
+                "marine anomaly"
+            ],
+            "severity_level": "medium",
+            "needs_immediate_intervention": true,
+            "explanation": "Repeated unusual recession of the sea along the coastline can indicate underlying bathymetric changes, offshore seismic activity, or severe tidal anomalies that require monitoring to prevent sudden hazards to coastal communities."
+        },
+        "priority_score": 58,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "risk_assessment",
+                    "root_cause",
+                    "signal_validation",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "climate_signal",
+                "node": "Climate Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "climate_ecosystem_system",
+                "domain": "Climate & Ecosystem System",
+                "node_id": "ecological_stress",
+                "node": "Ecological Stress",
+                "stage": "Ecosystem response",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "social_behavioral_system",
+                "domain": "Social & Behavioral System",
+                "node_id": "community_pressure",
+                "node": "Community Pressure",
+                "stage": "Community impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "water_system",
+                "domain": "Water System",
+                "node_id": "dependent_systems",
+                "node": "Dependent Systems",
+                "stage": "Downstream impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "coastal_service_disruption",
+                "node": "Coastal Service Disruption",
+                "stage": "System impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "eb50eb4338983b5cfbe976bd64a8dd5c",
+        "timestamp": "2026-12-07T04:56:19.224097",
+        "title": "Sea recession observed at Kappad Beach following Cyclone Ockhi",
+        "summary": "The sea receded at Kappad Beach in Kozhikode, sparking public fears of a tsunami shortly after Cyclone Ockhi impacted Kerala and Tamil Nadu with heavy rains and strong winds.",
+        "domain_classification": [
+            "Ocean",
+            "DRR"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "India",
+            "region": "Kozhikode, Kerala",
+            "lat": 11.2450558,
+            "lon": 75.7754716
+        },
+        "manifestation": {
+            "how_it_is_observed": "Unusual recession of seawater from the shoreline",
+            "key_indicators": [
+                "Abnormal shoreline retreat",
+                "Post-cyclone ocean anomaly",
+                "Public tsunami panic"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "coastal communities",
+                "local public safety",
+                "marine infrastructure"
+            ]
+        },
+        "escalation": {
+            "speed": "fast",
+            "urgency": "high"
+        },
+        "sources": [
+            "http://newindianexpress.com/galleries/nation/2017/dec/01/fears-of-tsunami-as-sea-recedes-at-kappad-beach-in-kozhikode-even-as-cyclone-ockhi-moves-away-101073.html"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "natural_anomaly",
+                "policy_gap"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 6,
+            "risk_type": [
+                "natural_hazard",
+                "public_panic"
+            ],
+            "severity_level": "medium",
+            "needs_immediate_intervention": true,
+            "explanation": "The sudden recession of the sea following a major cyclone (Ockhi) induced widespread public panic and fear of a tsunami. While this is often a natural hydrodynamic response to storm surges and low-pressure systems, a lack of immediate public communication and hazard awareness can lead to dangerous coastal crowding or stampedes."
+        },
+        "priority_score": 68,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation",
+                    "root_cause",
+                    "signal_validation"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 0.88,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation"
+                ]
+            },
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "social_pressure",
+                "node": "Social Pressure",
+                "stage": "Community impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.82,
+                "evidence": [
+                    "manifestation",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "cascading_disruption",
+                "node": "Cascading Disruption",
+                "stage": "Impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.82,
+                "evidence": [
+                    "manifestation",
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "exposure_growth",
+                "node": "Exposure Growth",
+                "stage": "Exposure",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "technology_digital_system",
+                "domain": "Technology & Digital Transformation",
+                "node_id": "technology_signal",
+                "node": "Technology Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "ecosystem_stress",
+                "node": "System Stress",
+                "stage": "Emerging pressure",
+                "kind": "stress",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "institutional_strain",
+                "node": "Institutional Strain",
+                "stage": "Governance impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "response_pressure",
+                "node": "Response Pressure",
+                "stage": "Response capacity",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            },
+            {
+                "domain_id": "governance_institutional_system",
+                "domain": "Governance & Institutional System",
+                "node_id": "institutional_strain",
+                "node": "Institutional Strain",
+                "stage": "Institutional impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.66,
+                "evidence": [
+                    "risk_assessment"
+                ]
+            }
+        ]
     }
 ]
