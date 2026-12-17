@@ -61841,5 +61841,328 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "b527ad74271aeb0c428cae28545614ee",
+        "timestamp": "2026-12-17T03:44:31.822054",
+        "title": "Unexplained Sea Recession Sparks Coastal Panic in Weligama",
+        "summary": "An unexpected receding of the sea in Weligama, Sri Lanka, caused public panic and fear of a tsunami, highlighting community vulnerability and anxiety regarding sudden coastal anomalies even in the absence of official disaster warnings.",
+        "domain_classification": [
+            "Ocean",
+            "DRR",
+            "Social/Behavioral"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "Sri Lanka",
+            "region": "Weligama",
+            "lat": 5.9751305,
+            "lon": 80.429139
+        },
+        "manifestation": {
+            "how_it_is_observed": "Unusual and sudden receding of seawater observed by local residents along the coast.",
+            "key_indicators": [
+                "abnormal sea level drop",
+                "public panic",
+                "coastal anxiety"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "coastal populations",
+                "public safety perception",
+                "local tourism and economy"
+            ]
+        },
+        "escalation": {
+            "speed": "fast",
+            "urgency": "medium"
+        },
+        "sources": [
+            "/go/v1/AazWnQ83N7JoayNagAEeiOl1v_4z5dxsRkd-2xiCgZHfJWvA4ptMj_vpsWKFKyphkOE6xNEEkMcI8dqeFHkdqx_kahKuRv8iIBwD0jk71gYIPjud4gRe5dJTdtjYBr_kYe1Ik2SgFToXAZrwvsqoWHuoNuLl1C_naB6Q6kvbUYCvM2HjgeYEDU9BFnEZjoV0K7POKlLXDwe9gdBgpG0iq6r8eRF1BitnvMBE1FfyViS1Yqk99PGlZnelpWKGHW7EkKkWdvp474p3p5m2Vwiq4K2jyQEM"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "behavioral_neglect"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "panic and misinformation"
+            ],
+            "severity_level": "low",
+            "needs_immediate_intervention": false,
+            "explanation": "A sudden receding of the sea in Weligama triggered public panic regarding a potential tsunami, though meteorological authorities quickly confirmed no threat existed. While the natural phenomenon itself was harmless, the incident highlights vulnerability to panic driven by a lack of public awareness regarding natural coastal anomalies."
+        },
+        "priority_score": 50,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation",
+                    "signal_validation",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "social_pressure",
+                "node": "Social Pressure",
+                "stage": "Community impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.82,
+                "evidence": [
+                    "manifestation",
+                    "risk_assessment",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "cascading_disruption",
+                "node": "Cascading Disruption",
+                "stage": "Impact",
+                "kind": "consequence",
+                "match": "evidence_linked",
+                "confidence": 0.82,
+                "evidence": [
+                    "manifestation"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "social_behavioral_system",
+                "domain": "Social & Behavioral System",
+                "node_id": "behavioral_signal",
+                "node": "Behavioral Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "heuristic",
+                "confidence": 0.74,
+                "evidence": [
+                    "domain_classification"
+                ]
+            },
+            {
+                "domain_id": "biodiversity_system",
+                "domain": "Biodiversity System",
+                "node_id": "population_decline",
+                "node": "Population Decline",
+                "stage": "Population response",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "exposure_growth",
+                "node": "Exposure Growth",
+                "stage": "Exposure",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            },
+            {
+                "domain_id": "biodiversity_system",
+                "domain": "Biodiversity System",
+                "node_id": "human_ecological_exposure",
+                "node": "Human-Ecological Exposure",
+                "stage": "Downstream impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "hazard_escalation",
+                "node": "Hazard Escalation",
+                "stage": "Hazard development",
+                "kind": "stress",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "governance_institutional_system",
+                "domain": "Governance & Institutional System",
+                "node_id": "policy_regulatory_gap",
+                "node": "Policy & Regulatory Gap",
+                "stage": "Governance condition",
+                "kind": "stress",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "governance_institutional_system",
+                "domain": "Governance & Institutional System",
+                "node_id": "service_resilience_gap",
+                "node": "Service & Resilience Gap",
+                "stage": "System impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "risk_assessment",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "livelihood_food_system",
+                "domain": "Livelihood & Food System",
+                "node_id": "household_community_pressure",
+                "node": "Household & Community Pressure",
+                "stage": "Community impact",
+                "kind": "consequence",
+                "match": "heuristic",
+                "confidence": 0.68,
+                "evidence": [
+                    "summary"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "6ff40171307953973df16e9c10dc5fb1",
+        "timestamp": "2026-12-17T03:44:53.495248",
+        "title": "Unusual sea recession reported in Weligama",
+        "summary": "Residents in Weligama reported unusual sea conditions where the ocean receded, prompting an assessment by the Disaster Management Centre though no tsunami threat was declared.",
+        "domain_classification": [
+            "Ocean",
+            "DRR"
+        ],
+        "signal_intensity": "moderate",
+        "location": {
+            "country": "Sri Lanka",
+            "region": "Weligama",
+            "lat": 5.9751305,
+            "lon": 80.429139
+        },
+        "manifestation": {
+            "how_it_is_observed": "Observed by local residents as an abnormal receding of the sea.",
+            "key_indicators": [
+                "abnormal sea level drop",
+                "coastal anomaly"
+            ]
+        },
+        "potential_impact": {
+            "threat_level": "medium",
+            "affected_elements": [
+                "coastal communities",
+                "local infrastructure",
+                "marine safety"
+            ]
+        },
+        "escalation": {
+            "speed": "fast",
+            "urgency": "medium"
+        },
+        "sources": [
+            "https://lakfeed.com/en/news/stories/49a9-no-tsunami-threat-dmc-says-after-unusual-sea"
+        ],
+        "root_cause_analysis": {
+            "root_cause": [
+                "natural_anomaly"
+            ]
+        },
+        "risk_assessment": {
+            "risk_score": 4,
+            "risk_type": [
+                "natural_anomaly"
+            ],
+            "severity_level": "low",
+            "needs_immediate_intervention": false,
+            "explanation": "Unusual sea recession reported in Weligama caused brief public concern, but the Disaster Management Centre (DMC) confirmed there is no tsunami threat, indicating a localized or minor oceanographic anomaly."
+        },
+        "priority_score": 50,
+        "critical_flag": false,
+        "pathway_matches": [
+            {
+                "domain_id": "cross_system_cascade",
+                "domain": "Cross-System Cascade",
+                "node_id": "latent_signal",
+                "node": "Latent Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 1.0,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation",
+                    "risk_assessment",
+                    "root_cause",
+                    "signal_validation",
+                    "summary"
+                ]
+            },
+            {
+                "domain_id": "ocean_coastal_system",
+                "domain": "Ocean & Coastal System",
+                "node_id": "marine_signal",
+                "node": "Marine Signal",
+                "stage": "Early observation",
+                "kind": "signal",
+                "match": "evidence_linked",
+                "confidence": 0.88,
+                "evidence": [
+                    "domain_classification",
+                    "manifestation"
+                ]
+            },
+            {
+                "domain_id": "disaster_risk_system",
+                "domain": "Disaster Risk System",
+                "node_id": "exposure_growth",
+                "node": "Exposure Growth",
+                "stage": "Exposure",
+                "kind": "stress",
+                "match": "evidence_linked",
+                "confidence": 0.72,
+                "evidence": [
+                    "potential_impact"
+                ]
+            }
+        ]
     }
 ]
